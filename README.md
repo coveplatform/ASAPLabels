@@ -10,7 +10,9 @@ Plain HTML + CSS, no build step. Open `index.html` to preview, or deploy the fol
 ## Pages
 - `index.html` — Home
 - `labels.html` — Labels (blanks, custom, overprinting)
-- `printers.html` — Printers & Software
+- `printers.html` — Printers (Toshiba & Zebra)
+- `software.html` — Software (BarTender)
+- `consumables.html` — Consumables (ribbons & stock)
 - `service.html` — Service & Support
 
 See `HANDOFF.md` for content sources, the `[CONFIRM]` checklist (hours, enquiry-form key, real photos),
